@@ -1,2 +1,2 @@
 # hacktheb0x
-you know how ya get to carnegie hall dontcha?
+you know how to get to carnegie hall dontcha?
